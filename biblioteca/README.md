@@ -39,4 +39,4 @@ flowchart LR
 (adicione: desktop, celular e tema escuro)
 
 ## Commits
-(cole aqui a saída de `git log --oneline`)
+(cole aqui a saída de `git log --oneline`) 
