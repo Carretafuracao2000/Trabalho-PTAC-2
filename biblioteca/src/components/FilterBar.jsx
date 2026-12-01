@@ -1,6 +1,6 @@
 import { genres } from "@/data/books";
 
-// Sem estado próprio: o gênero ativo vem do App por props
+
 export default function FilterBar({ generoAtivo, onEscolher }) {
   const opcoes = ["Todos", ...genres];
 

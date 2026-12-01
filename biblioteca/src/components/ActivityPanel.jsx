@@ -6,14 +6,13 @@ export default function ActivityPanel() {
   const [atividades, setAtividades] = useState([]);
 
   useEffect(() => {
-    // Ao montar: se inscreve no event bus
+   
     const cancelar = subscribe((message) => {
-      setAtividades((anterior) => [message, ...anterior].slice(0, 5)); // só as 5 últimas
+      setAtividades((anterior) => [message, ...anterior].slice(0, 5)); 
     });
-    // Cleanup: ao desmontar, cancela a inscrição (evita evento duplicado)
+    
     return cancelar;
-  }, []); // [] = roda só uma vez
-
+  }, []); 
   return (
     <Card className="gap-2 p-4">
       <h2 className="font-semibold">Atividade recente</h2>

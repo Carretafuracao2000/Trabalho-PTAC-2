@@ -1,4 +1,4 @@
-// Catálogo separado da interface (RF1): a UI só importa estes dados.
+
 export const genres = ["Ficção", "Fantasia", "Tecnologia", "História", "Ciência", "Romance"];
 
 export const books = [

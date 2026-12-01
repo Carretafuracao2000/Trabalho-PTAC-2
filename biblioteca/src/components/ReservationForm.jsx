@@ -5,20 +5,19 @@ import { Card } from "@/components/ui/card";
 import { emit } from "@/lib/eventBus";
 
 export default function ReservationForm() {
-  const [email, setEmail] = useState(""); // input controlado
+  const [email, setEmail] = useState(""); 
   const [erro, setErro] = useState("");
   const [confirmacao, setConfirmacao] = useState("");
 
   function handleChange(event) {
     setEmail(event.target.value);
-    setErro(""); // o erro some quando o usuário digita
+    setErro(""); 
   }
 
   function handleSubmit(event) {
-    event.preventDefault(); // não deixa a página recarregar
-    const valor = email.trim(); // trim tira os espaços
+    event.preventDefault(); 
+    const valor = email.trim(); 
 
-    // precisa ter @ e um ponto depois do @
     const arroba = valor.indexOf("@");
     const emailValido = arroba > 0 && valor.indexOf(".", arroba) > arroba + 1 && !valor.endsWith(".");
 

@@ -8,7 +8,7 @@ export default function BookCard({ book, emprestado, onEmprestar }) {
   const [consultando, setConsultando] = useState(false);
   const [resultado, setResultado] = useState("");
 
-  // Simula uma requisição: a Promise só resolve depois de 800ms
+ 
   function consultar() {
     setConsultando(true);
     setResultado("");
