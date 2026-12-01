@@ -8,7 +8,7 @@ export default function BookCard({ book, emprestado, onEmprestar }) {
   const [consultando, setConsultando] = useState(false);
   const [resultado, setResultado] = useState("");
 
- 
+  
   function consultar() {
     setConsultando(true);
     setResultado("");

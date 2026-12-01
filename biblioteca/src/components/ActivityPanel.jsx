@@ -13,6 +13,7 @@ export default function ActivityPanel() {
     
     return cancelar;
   }, []); 
+
   return (
     <Card className="gap-2 p-4">
       <h2 className="font-semibold">Atividade recente</h2>

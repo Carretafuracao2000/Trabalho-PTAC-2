@@ -15,6 +15,7 @@ export default function App() {
   const [emprestimos, setEmprestimos] = useState([]);
   const [escuro, setEscuro] = useState(false);
 
+ 
   const livrosVisiveis =
     generoAtivo === "Todos" ? books : books.filter((book) => book.genre === generoAtivo);
 
@@ -41,13 +42,13 @@ export default function App() {
       <div className="min-h-screen bg-stone-50 text-stone-900 dark:bg-stone-900 dark:text-stone-100">
         <Header
           total={emprestimos.length}
-          escuro={escuro} 
-          onAlternarTema={() => setEscuro(!escuro)} 
+          escuro={escuro}
+          onAlternarTema={() => setEscuro(!escuro)}
         />
 
         <main className="mx-auto max-w-6xl space-y-6 p-4">
           <FilterBar generoAtivo={generoAtivo} onEscolher={escolherGenero} />
-          <BookGrid books={livrosVisiveis} emprestimos={emprestimos} onEmprestar={emprestar} /> 
+          <BookGrid books={livrosVisiveis} emprestimos={emprestimos} onEmprestar={emprestar} />
 
           <div className="grid gap-4 md:grid-cols-3">
             <LoanPanel emprestimos={emprestimos} onDevolver={devolver} />
