@@ -1,17 +1,16 @@
-
-export const genres = ["Ficção", "Fantasia", "Tecnologia", "História", "Ciência", "Romance"];
+export const genres = ["Sobrenatural", "Ação", "Aventura", "Drama", "Fantasia"];
 
 export const books = [
-  { id: 1, title: "1984", author: "George Orwell", genre: "Ficção", pages: 328, available: true },
-  { id: 2, title: "Eu, Robô", author: "Isaac Asimov", genre: "Ficção", pages: 320, available: false },
-  { id: 3, title: "O Hobbit", author: "J.R.R. Tolkien", genre: "Fantasia", pages: 336, available: true },
-  { id: 4, title: "A Sociedade do Anel", author: "J.R.R. Tolkien", genre: "Fantasia", pages: 576, available: true },
-  { id: 5, title: "Código Limpo", author: "Robert C. Martin", genre: "Tecnologia", pages: 464, available: true },
-  { id: 6, title: "O Programador Pragmático", author: "Andrew Hunt", genre: "Tecnologia", pages: 352, available: false },
-  { id: 7, title: "Sapiens", author: "Yuval Noah Harari", genre: "História", pages: 464, available: true },
-  { id: 8, title: "Armas, Germes e Aço", author: "Jared Diamond", genre: "História", pages: 472, available: true },
-  { id: 9, title: "Cosmos", author: "Carl Sagan", genre: "Ciência", pages: 480, available: true },
-  { id: 10, title: "Uma Breve História do Tempo", author: "Stephen Hawking", genre: "Ciência", pages: 256, available: true },
-  { id: 11, title: "Dom Casmurro", author: "Machado de Assis", genre: "Romance", pages: 256, available: true },
-  { id: 12, title: "Orgulho e Preconceito", author: "Jane Austen", genre: "Romance", pages: 424, available: false },
+  { id: 1, title: "Jujutsu Kaisen Vol. 1", author: "Gege Akutami", genre: "Sobrenatural", pages: 192, available: true },
+  { id: 2, title: "Jujutsu Kaisen Vol. 2", author: "Gege Akutami", genre: "Sobrenatural", pages: 192, available: true },
+  { id: 3, title: "Jujutsu Kaisen Vol. 10", author: "Gege Akutami", genre: "Ação", pages: 192, available: false },
+  { id: 4, title: "Jujutsu Kaisen Vol. 14", author: "Gege Akutami", genre: "Ação", pages: 192, available: true },
+  { id: 5, title: "Naruto Vol. 1", author: "Masashi Kishimoto", genre: "Aventura", pages: 192, available: true },
+  { id: 6, title: "Naruto Vol. 2", author: "Masashi Kishimoto", genre: "Aventura", pages: 192, available: true },
+  { id: 7, title: "Naruto Vol. 10", author: "Masashi Kishimoto", genre: "Aventura", pages: 192, available: true },
+  { id: 8, title: "Naruto Vol. 27", author: "Masashi Kishimoto", genre: "Drama", pages: 192, available: false },
+  { id: 9, title: "Kimetsu no Yaiba Vol. 1", author: "Koyoharu Gotouge", genre: "Fantasia", pages: 192, available: true },
+  { id: 10, title: "Kimetsu no Yaiba Vol. 2", author: "Koyoharu Gotouge", genre: "Fantasia", pages: 192, available: false },
+  { id: 11, title: "Kimetsu no Yaiba Vol. 10", author: "Koyoharu Gotouge", genre: "Fantasia", pages: 192, available: true },
+  { id: 12, title: "Kimetsu no Yaiba Vol. 19", author: "Koyoharu Gotouge", genre: "Drama", pages: 192, available: true },
 ];
