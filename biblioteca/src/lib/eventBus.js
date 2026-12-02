@@ -1,7 +1,7 @@
 
 let listeners = [];
 
-/
+
 export function subscribe(listener) {
   listeners.push(listener);
   return () => {
@@ -9,7 +9,7 @@ export function subscribe(listener) {
   };
 }
 
-/
+
 export function emit(message) {
   listeners.forEach((listener) => listener(message));
 }
