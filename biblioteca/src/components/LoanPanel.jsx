@@ -1,19 +1,21 @@
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-
 export default function LoanPanel({ emprestimos, onDevolver }) {
   return (
-    <Card className="gap-2 p-4">
+    <div className="rounded-lg border bg-white p-4">
       <h2 className="font-semibold">Empréstimos ativos</h2>
-      {emprestimos.length === 0 && <p className="text-sm">Nenhum livro emprestado.</p>}
+      {emprestimos.length === 0 && (
+        <p className="text-sm text-stone-600">Nenhum livro emprestado.</p>
+      )}
       {emprestimos.map((book) => (
-        <div key={book.id} className="flex items-center justify-between text-sm">
+        <div key={book.id} className="flex items-center justify-between gap-2 text-sm">
           <span>{book.title}</span>
-          <Button size="sm" variant="outline" onClick={() => onDevolver(book)}>
+          <button
+            onClick={() => onDevolver(book)}
+            className="rounded-md border border-stone-300 px-3 py-1 hover:bg-stone-100"
+          >
             Devolver
-          </Button>
+          </button>
         </div>
       ))}
-    </Card>
+    </div>
   );
 }

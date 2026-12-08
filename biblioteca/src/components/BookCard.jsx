@@ -1,6 +1,4 @@
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
 import { emit } from "@/lib/eventBus";
 
 export default function BookCard({ book, emprestado, onEmprestar }) {
@@ -8,37 +6,47 @@ export default function BookCard({ book, emprestado, onEmprestar }) {
   const [consultando, setConsultando] = useState(false);
   const [resultado, setResultado] = useState("");
 
-  
   function consultar() {
     setConsultando(true);
     setResultado("");
-    new Promise((resolve) => setTimeout(() => resolve(available), 800)).then((disponivel) => {
+
+    setTimeout(() => {
       setConsultando(false);
-      setResultado(disponivel ? "Disponível para empréstimo" : "Indisponível no momento");
+      setResultado(available ? "Disponível para empréstimo" : "Indisponível no momento");
       emit(`Consulta concluída: ${title}`);
-    });
+    }, 800);
   }
 
   return (
-    <Card className="group gap-2 p-4 hover:shadow-lg">
-      {/* Capa placeholder: inicial do título, cresce no hover do card */}
+    <div className="rounded-lg border bg-white p-4 shadow-sm hover:shadow-lg">
       <div className="overflow-hidden rounded">
-        <div className="flex h-28 items-center justify-center bg-teal-600 text-4xl font-bold text-white transition group-hover:scale-110">
+        <div className="flex h-28 items-center justify-center bg-teal-600 text-4xl font-bold text-white">
           {title[0]}
         </div>
       </div>
-      <h2 className="font-semibold">{title}</h2>
+
+      <h2 className="mt-2 font-semibold">{title}</h2>
       <p className="text-sm text-stone-500">{author}</p>
       <p className="text-xs text-stone-500">{`${genre} · ${pages} páginas`}</p>
 
-      <Button onClick={() => onEmprestar(book)} disabled={!available || emprestado}>
+      <button
+        onClick={() => onEmprestar(book)}
+        disabled={!available || emprestado}
+        className="mt-3 w-full rounded-md bg-teal-700 px-3 py-2 text-sm text-white hover:bg-teal-800 disabled:cursor-not-allowed disabled:bg-stone-400"
+      >
         {emprestado ? "Emprestado" : "Emprestar"}
-      </Button>
-      <Button variant="outline" onClick={consultar} disabled={consultando}>
+      </button>
+
+      <button
+        onClick={consultar}
+        disabled={consultando}
+        className="mt-2 w-full rounded-md border border-stone-300 px-3 py-2 text-sm hover:bg-stone-100 disabled:cursor-not-allowed disabled:opacity-60"
+      >
         Consultar disponibilidade
-      </Button>
-      {consultando && <p className="text-sm">Consultando...</p>}
-      {resultado && <p className="text-sm">{resultado}</p>}
-    </Card>
+      </button>
+
+      {consultando && <p className="mt-2 text-sm">Consultando...</p>}
+      {resultado && <p className="mt-2 text-sm">{resultado}</p>}
+    </div>
   );
 }
