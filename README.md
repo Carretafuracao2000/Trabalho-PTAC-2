@@ -30,6 +30,7 @@ A reserva e a consulta de disponibilidade são demonstrações do funcionamento 
 ### Captura de dela
 
 ### Desktop
+<img width="2810" height="3504" alt="desktop print" src="https://github.com/user-attachments/assets/f56200a4-49d1-4507-8d80-9207a81a067c" />
 
 ### Mobile
 <img width="1179" height="14010" alt="Print ptac2 para readme" src="https://github.com/user-attachments/assets/387ca7e4-5865-4dd0-a0b3-a647059d1dd9" />
