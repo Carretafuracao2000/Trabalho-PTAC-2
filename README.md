@@ -22,8 +22,6 @@ npm run dev
 - `ActivityPanel.jsx`: mostra as últimas ações feitas na página.
 - `eventBus.js`: avisa o painel quando alguma ação acontece.
 
-O projeto usa apenas o tema claro. Os botões, cartões e campo de e-mail foram feitos diretamente nos componentes, sem usar shadcn/ui.
-
 ## Observação
 
 A reserva e a consulta de disponibilidade são demonstrações do funcionamento da interface. O projeto não envia e-mails de verdade e não usa banco de dados.
